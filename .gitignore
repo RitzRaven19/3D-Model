@@ -1,0 +1,9 @@
+.next
+node_modules
+out
+dist
+coverage
+*.log
+*.local
+*.tmp
+3D-Model/
